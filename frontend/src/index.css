@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #171717;
+  background-color: #F5F5F5;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+
+/* Buttons */
+.btn {
+  @apply px-6 py-3 rounded-lg font-medium transition-all duration-200;
+}
+
+.btn-primary {
+  @apply bg-primary-dark text-white hover:bg-primary;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-white hover:bg-secondary-light;
+}
+
+.btn-outline {
+  @apply border-2 border-primary text-primary hover:bg-primary hover:text-white;
+}
+
+/* Inputs */
+.input {
+  @apply w-full px-4 py-3 border border-border-light rounded-lg focus:outline-none focus:border-secondary transition-colors;
+}
+
+.input:focus {
+  border-color: #3B9FCD;
+  box-shadow: 0 0 0 3px rgba(61, 158, 205, 0.1);
+}
+
+/* Cards */
+.card {
+  @apply bg-white rounded-lg shadow-sm p-6;
+}
+
+.card-hover {
+  @apply card hover:shadow-md transition-shadow;
+}
